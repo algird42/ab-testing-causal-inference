@@ -61,7 +61,7 @@ The app needs no secrets, data files or external services: all data are generate
 (about 6 seconds, ~400 MB of memory), and heavy computations are cached with `st.cache_data`.
 
 1. Sign in to [share.streamlit.io](https://share.streamlit.io) with GitHub and click **Create app → Deploy a public app from GitHub**.
-2. Repository: `algird42/AB_test`, Branch: `main`, Main file path: `app.py`.
+2. Repository: `algird42/ab-testing-causal-inference`, Branch: `main`, Main file path: `app.py`.
 3. Under **Advanced settings**, pick Python **3.12** (also tested on 3.13 and 3.14).
 4. Choose an App URL such as `ab-test-causal.streamlit.app` and click **Deploy**.
 

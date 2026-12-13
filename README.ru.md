@@ -61,7 +61,7 @@ pytest
 (около 6 секунд, ~400 МБ памяти), а тяжёлые расчёты кэшируются через `st.cache_data`.
 
 1. Зайти на [share.streamlit.io](https://share.streamlit.io) через GitHub и нажать **Create app → Deploy a public app from GitHub**.
-2. Repository: `algird42/AB_test`, Branch: `main`, Main file path: `app.py`.
+2. Repository: `algird42/ab-testing-causal-inference`, Branch: `main`, Main file path: `app.py`.
 3. В **Advanced settings** выбрать Python **3.12** (проверено также на 3.13 и 3.14).
 4. Задать адрес в поле App URL, например `ab-test-causal.streamlit.app` (слово «onboarding» в адресе запрещено), и нажать **Deploy**.
 
